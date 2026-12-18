@@ -1,0 +1,761 @@
+[
+  {
+    "name": "scara_base_front",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      216.0,
+      230.0,
+      16.0
+    ],
+    "center_mm": [
+      232.0,
+      250.0,
+      13.0
+    ],
+    "volume_cm3": 603.59,
+    "mass_g": 294.34,
+    "web_stl": "/models/scara/scara_base_front.stl",
+    "step_file": "cad/step/scara/parts/scara_base_front.step",
+    "print_time_min": 1616.5,
+    "stl_file": "cad/stl/scara/scara_base_front.stl",
+    "threemf_file": "cad/3mf/scara/scara_base_front.3mf"
+  },
+  {
+    "name": "scara_base_rear",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      136.0,
+      230.0,
+      12.0
+    ],
+    "center_mm": [
+      68.0,
+      250.0,
+      11.0
+    ],
+    "volume_cm3": 373.09,
+    "mass_g": 178.72,
+    "web_stl": "/models/scara/scara_base_rear.stl",
+    "step_file": "cad/step/scara/parts/scara_base_rear.step",
+    "print_time_min": 984.38,
+    "stl_file": "cad/stl/scara/scara_base_rear.stl",
+    "threemf_file": "cad/3mf/scara/scara_base_rear.3mf"
+  },
+  {
+    "name": "scara_foot_1",
+    "material": "Резина/TPU",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      24.0,
+      24.0,
+      5.0
+    ],
+    "center_mm": [
+      18.0,
+      150.0,
+      2.5
+    ],
+    "volume_cm3": 2.26,
+    "mass_g": 2.9,
+    "web_stl": "/models/scara/scara_foot_1.stl",
+    "step_file": "cad/step/scara/parts/scara_foot_1.step"
+  },
+  {
+    "name": "scara_foot_2",
+    "material": "Резина/TPU",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      24.0,
+      24.0,
+      5.0
+    ],
+    "center_mm": [
+      18.0,
+      350.0,
+      2.5
+    ],
+    "volume_cm3": 2.26,
+    "mass_g": 2.9,
+    "web_stl": "/models/scara/scara_foot_2.stl",
+    "step_file": "cad/step/scara/parts/scara_foot_2.step"
+  },
+  {
+    "name": "scara_foot_3",
+    "material": "Резина/TPU",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      24.0,
+      24.0,
+      5.0
+    ],
+    "center_mm": [
+      324.0,
+      150.0,
+      2.5
+    ],
+    "volume_cm3": 2.26,
+    "mass_g": 2.9,
+    "web_stl": "/models/scara/scara_foot_3.stl",
+    "step_file": "cad/step/scara/parts/scara_foot_3.step"
+  },
+  {
+    "name": "scara_foot_4",
+    "material": "Резина/TPU",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      24.0,
+      24.0,
+      5.0
+    ],
+    "center_mm": [
+      324.0,
+      350.0,
+      2.5
+    ],
+    "volume_cm3": 2.26,
+    "mass_g": 2.9,
+    "web_stl": "/models/scara/scara_foot_4.stl",
+    "step_file": "cad/step/scara/parts/scara_foot_4.step"
+  },
+  {
+    "name": "scara_shoulder_turret",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      129.3,
+      119.5,
+      82.1
+    ],
+    "center_mm": [
+      254.4,
+      265.7,
+      58.0
+    ],
+    "volume_cm3": 377.2,
+    "mass_g": 189.31,
+    "web_stl": "/models/scara/scara_shoulder_turret.stl",
+    "step_file": "cad/step/scara/parts/scara_shoulder_turret.step",
+    "print_time_min": 924.28,
+    "stl_file": "cad/stl/scara/scara_shoulder_turret.stl",
+    "threemf_file": "cad/3mf/scara/scara_shoulder_turret.3mf"
+  },
+  {
+    "name": "scara_j1_shaft",
+    "material": "Сталь хромир.",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "link1",
+    "size_mm": [
+      8.0,
+      8.0,
+      155.0
+    ],
+    "center_mm": [
+      275.0,
+      250.0,
+      94.5
+    ],
+    "volume_cm3": 7.79,
+    "mass_g": 61.2,
+    "web_stl": "/models/scara/scara_j1_shaft.stl",
+    "step_file": "cad/step/scara/parts/scara_j1_shaft.step"
+  },
+  {
+    "name": "scara_motor_j1",
+    "material": "NEMA 17 17HS4401",
+    "color": "#1f2937",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      42.3,
+      42.3,
+      62.0
+    ],
+    "center_mm": [
+      216.4,
+      250.0,
+      48.0
+    ],
+    "volume_cm3": 72.0,
+    "mass_g": 280.0,
+    "web_stl": "/models/scara/scara_motor_j1.stl",
+    "step_file": "cad/step/scara/parts/scara_motor_j1.step"
+  },
+  {
+    "name": "scara_pulley_j1_20t",
+    "material": "Алюминий",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "center_mm": [
+      216.4,
+      250.0,
+      40.0
+    ],
+    "volume_cm3": 2.35,
+    "mass_g": 6.3,
+    "web_stl": "/models/scara/scara_pulley_j1_20t.stl",
+    "step_file": "cad/step/scara/parts/scara_pulley_j1_20t.step"
+  },
+  {
+    "name": "scara_pulley_j1_60t",
+    "material": "Алюминий",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "link1",
+    "size_mm": [
+      44.5,
+      44.5,
+      18.0
+    ],
+    "center_mm": [
+      275.0,
+      250.0,
+      41.0
+    ],
+    "volume_cm3": 14.82,
+    "mass_g": 40.0,
+    "web_stl": "/models/scara/scara_pulley_j1_60t.stl",
+    "step_file": "cad/step/scara/parts/scara_pulley_j1_60t.step"
+  },
+  {
+    "name": "scara_motor_j2",
+    "material": "NEMA 17 17HS4401",
+    "color": "#1f2937",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      42.3,
+      42.3,
+      62.0
+    ],
+    "center_mm": [
+      213.7,
+      301.4,
+      81.0
+    ],
+    "volume_cm3": 72.0,
+    "mass_g": 280.0,
+    "web_stl": "/models/scara/scara_motor_j2.stl",
+    "step_file": "cad/step/scara/parts/scara_motor_j2.step"
+  },
+  {
+    "name": "scara_pulley_j2_in_20t",
+    "material": "Алюминий",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "center_mm": [
+      213.7,
+      301.4,
+      104.0
+    ],
+    "volume_cm3": 2.35,
+    "mass_g": 6.3,
+    "web_stl": "/models/scara/scara_pulley_j2_in_20t.stl",
+    "step_file": "cad/step/scara/parts/scara_pulley_j2_in_20t.step"
+  },
+  {
+    "name": "scara_coax_pulley_20t",
+    "material": "PETG+608ZZ",
+    "color": "#f59e0b",
+    "printed": true,
+    "group": "link1",
+    "size_mm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "center_mm": [
+      275.0,
+      250.0,
+      108.0
+    ],
+    "volume_cm3": 1.86,
+    "mass_g": 2.47,
+    "web_stl": "/models/scara/scara_coax_pulley_20t.stl",
+    "step_file": "cad/step/scara/parts/scara_coax_pulley_20t.step",
+    "print_time_min": 22.38,
+    "stl_file": "cad/stl/scara/scara_coax_pulley_20t.stl",
+    "threemf_file": "cad/3mf/scara/scara_coax_pulley_20t.3mf"
+  },
+  {
+    "name": "scara_link1",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "link1",
+    "size_mm": [
+      207.2,
+      120.1,
+      42.1
+    ],
+    "center_mm": [
+      193.4,
+      288.0,
+      149.0
+    ],
+    "volume_cm3": 210.9,
+    "mass_g": 134.39,
+    "web_stl": "/models/scara/scara_link1.stl",
+    "step_file": "cad/step/scara/parts/scara_link1.step",
+    "print_time_min": 725.98,
+    "stl_file": "cad/stl/scara/scara_link1.stl",
+    "threemf_file": "cad/3mf/scara/scara_link1.3mf"
+  },
+  {
+    "name": "scara_elbow_shaft",
+    "material": "Сталь хромир.",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "link2",
+    "size_mm": [
+      8.0,
+      8.0,
+      82.0
+    ],
+    "center_mm": [
+      111.9,
+      326.1,
+      169.0
+    ],
+    "volume_cm3": 4.12,
+    "mass_g": 32.4,
+    "web_stl": "/models/scara/scara_elbow_shaft.stl",
+    "step_file": "cad/step/scara/parts/scara_elbow_shaft.step"
+  },
+  {
+    "name": "scara_pulley_elbow_60t",
+    "material": "Алюминий",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "link2",
+    "size_mm": [
+      44.5,
+      44.5,
+      18.0
+    ],
+    "center_mm": [
+      111.9,
+      326.1,
+      143.0
+    ],
+    "volume_cm3": 14.82,
+    "mass_g": 40.0,
+    "web_stl": "/models/scara/scara_pulley_elbow_60t.stl",
+    "step_file": "cad/step/scara/parts/scara_pulley_elbow_60t.step"
+  },
+  {
+    "name": "scara_link2",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "link2",
+    "size_mm": [
+      205.0,
+      44.0,
+      166.0
+    ],
+    "center_mm": [
+      195.4,
+      326.1,
+      119.0
+    ],
+    "volume_cm3": 190.85,
+    "mass_g": 248.22,
+    "web_stl": "/models/scara/scara_link2.stl",
+    "step_file": "cad/step/scara/parts/scara_link2.step",
+    "print_time_min": 934.4,
+    "stl_file": "cad/stl/scara/scara_link2.stl",
+    "threemf_file": "cad/3mf/scara/scara_link2.3mf"
+  },
+  {
+    "name": "scara_z_housing",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "link2",
+    "size_mm": [
+      26.0,
+      44.0,
+      82.0
+    ],
+    "center_mm": [
+      272.9,
+      326.1,
+      77.0
+    ],
+    "volume_cm3": 36.08,
+    "mass_g": 33.78,
+    "web_stl": "/models/scara/scara_z_housing.stl",
+    "step_file": "cad/step/scara/parts/scara_z_housing.step",
+    "print_time_min": 200.33,
+    "stl_file": "cad/stl/scara/scara_z_housing.stl",
+    "threemf_file": "cad/3mf/scara/scara_z_housing.3mf"
+  },
+  {
+    "name": "scara_z_servo_mg90s",
+    "material": "MG90S",
+    "color": "#2563eb",
+    "printed": false,
+    "group": "link2",
+    "size_mm": [
+      32.5,
+      28.5,
+      12.2
+    ],
+    "center_mm": [
+      264.8,
+      343.8,
+      78.0
+    ],
+    "volume_cm3": 6.46,
+    "mass_g": 13.4,
+    "web_stl": "/models/scara/scara_z_servo_mg90s.stl",
+    "step_file": "cad/step/scara/parts/scara_z_servo_mg90s.step"
+  },
+  {
+    "name": "scara_z_pinion",
+    "material": "PLA+",
+    "color": "#f59e0b",
+    "printed": true,
+    "group": "link2",
+    "size_mm": [
+      31.8,
+      12.0,
+      31.8
+    ],
+    "center_mm": [
+      270.9,
+      326.1,
+      78.0
+    ],
+    "volume_cm3": 5.91,
+    "mass_g": 6.79,
+    "web_stl": "/models/scara/scara_z_pinion.stl",
+    "step_file": "cad/step/scara/parts/scara_z_pinion.step",
+    "print_time_min": 38.4,
+    "stl_file": "cad/stl/scara/scara_z_pinion.stl",
+    "threemf_file": "cad/3mf/scara/scara_z_pinion.3mf"
+  },
+  {
+    "name": "scara_z_rack_slider",
+    "material": "PETG",
+    "color": "#f59e0b",
+    "printed": true,
+    "group": "z_carriage",
+    "size_mm": [
+      28.2,
+      36.4,
+      68.0
+    ],
+    "center_mm": [
+      281.8,
+      326.1,
+      92.7
+    ],
+    "volume_cm3": 12.39,
+    "mass_g": 12.64,
+    "web_stl": "/models/scara/scara_z_rack_slider.stl",
+    "step_file": "cad/step/scara/parts/scara_z_rack_slider.step",
+    "print_time_min": 102.98,
+    "stl_file": "cad/stl/scara/scara_z_rack_slider.stl",
+    "threemf_file": "cad/3mf/scara/scara_z_rack_slider.3mf"
+  },
+  {
+    "name": "scara_magnet_cup",
+    "material": "PETG",
+    "color": "#f59e0b",
+    "printed": true,
+    "group": "z_carriage",
+    "size_mm": [
+      27.6,
+      27.6,
+      18.6
+    ],
+    "center_mm": [
+      281.9,
+      326.1,
+      49.5
+    ],
+    "volume_cm3": 5.35,
+    "mass_g": 8.37,
+    "web_stl": "/models/scara/scara_magnet_cup.stl",
+    "step_file": "cad/step/scara/parts/scara_magnet_cup.step",
+    "print_time_min": 64.38,
+    "stl_file": "cad/stl/scara/scara_magnet_cup.stl",
+    "threemf_file": "cad/3mf/scara/scara_magnet_cup.3mf"
+  },
+  {
+    "name": "scara_electromagnet_p20",
+    "material": "P20/15 12В",
+    "color": "#64748b",
+    "printed": false,
+    "group": "z_carriage",
+    "size_mm": [
+      20.0,
+      20.0,
+      15.0
+    ],
+    "center_mm": [
+      281.9,
+      326.1,
+      47.7
+    ],
+    "volume_cm3": 4.71,
+    "mass_g": 28.0,
+    "web_stl": "/models/scara/scara_electromagnet_p20.stl",
+    "step_file": "cad/step/scara/parts/scara_electromagnet_p20.step"
+  },
+  {
+    "name": "scara_operator_deck",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      126.0,
+      216.0,
+      42.0
+    ],
+    "center_mm": [
+      68.0,
+      250.0,
+      38.0
+    ],
+    "volume_cm3": 206.85,
+    "mass_g": 180.69,
+    "web_stl": "/models/scara/scara_operator_deck.stl",
+    "step_file": "cad/step/scara/parts/scara_operator_deck.step",
+    "print_time_min": 931.77,
+    "stl_file": "cad/stl/scara/scara_operator_deck.stl",
+    "threemf_file": "cad/3mf/scara/scara_operator_deck.3mf"
+  },
+  {
+    "name": "scara_estop_button",
+    "material": "LA38 22мм",
+    "color": "#dc2626",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      38.0,
+      38.0,
+      56.0
+    ],
+    "center_mm": [
+      44.0,
+      178.0,
+      51.0
+    ],
+    "volume_cm3": 57.42,
+    "mass_g": 72.9,
+    "web_stl": "/models/scara/scara_estop_button.stl",
+    "step_file": "cad/step/scara/parts/scara_estop_button.step"
+  },
+  {
+    "name": "scara_breadboard_400",
+    "material": "Макетка 400",
+    "color": "#f8fafc",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      55.0,
+      83.0,
+      9.5
+    ],
+    "center_mm": [
+      92.0,
+      302.0,
+      25.8
+    ],
+    "volume_cm3": 43.37,
+    "mass_g": 55.1,
+    "web_stl": "/models/scara/scara_breadboard_400.stl",
+    "step_file": "cad/step/scara/parts/scara_breadboard_400.step"
+  },
+  {
+    "name": "scara_black_pill",
+    "material": "STM32F411",
+    "color": "#111827",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      21.0,
+      53.3,
+      4.8
+    ],
+    "center_mm": [
+      84.0,
+      233.9,
+      29.4
+    ],
+    "volume_cm3": 2.0,
+    "mass_g": 2.5,
+    "web_stl": "/models/scara/scara_black_pill.stl",
+    "step_file": "cad/step/scara/parts/scara_black_pill.step"
+  },
+  {
+    "name": "scara_battery_tray",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      114.0,
+      44.0,
+      21.0
+    ],
+    "center_mm": [
+      207.0,
+      180.0,
+      27.5
+    ],
+    "volume_cm3": 24.55,
+    "mass_g": 27.55,
+    "web_stl": "/models/scara/scara_battery_tray.stl",
+    "step_file": "cad/step/scara/parts/scara_battery_tray.step",
+    "print_time_min": 129.8,
+    "stl_file": "cad/stl/scara/scara_battery_tray.stl",
+    "threemf_file": "cad/3mf/scara/scara_battery_tray.3mf"
+  },
+  {
+    "name": "scara_lipo_3s",
+    "material": "LiPo 3S XT60",
+    "color": "#eab308",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      106.0,
+      36.0,
+      26.0
+    ],
+    "center_mm": [
+      207.0,
+      180.0,
+      33.0
+    ],
+    "volume_cm3": 99.13,
+    "mass_g": 145.0,
+    "web_stl": "/models/scara/scara_lipo_3s.stl",
+    "step_file": "cad/step/scara/parts/scara_lipo_3s.step"
+  },
+  {
+    "name": "scara_cam_mast_lower",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      44.0,
+      34.0,
+      195.0
+    ],
+    "center_mm": [
+      165.0,
+      155.0,
+      114.5
+    ],
+    "volume_cm3": 91.74,
+    "mass_g": 68.64,
+    "web_stl": "/models/scara/scara_cam_mast_lower.stl",
+    "step_file": "cad/step/scara/parts/scara_cam_mast_lower.step",
+    "print_time_min": 327.05,
+    "stl_file": "cad/stl/scara/scara_cam_mast_lower.stl",
+    "threemf_file": "cad/3mf/scara/scara_cam_mast_lower.3mf"
+  },
+  {
+    "name": "scara_cam_mast_upper",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      44.0,
+      34.0,
+      195.0
+    ],
+    "center_mm": [
+      165.0,
+      155.0,
+      309.5
+    ],
+    "volume_cm3": 91.74,
+    "mass_g": 68.64,
+    "web_stl": "/models/scara/scara_cam_mast_upper.stl",
+    "step_file": "cad/step/scara/parts/scara_cam_mast_upper.step",
+    "print_time_min": 327.05,
+    "stl_file": "cad/stl/scara/scara_cam_mast_upper.stl",
+    "threemf_file": "cad/3mf/scara/scara_cam_mast_upper.3mf"
+  },
+  {
+    "name": "scara_camera_clamp",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      70.7,
+      54.3,
+      27.0
+    ],
+    "center_mm": [
+      174.8,
+      158.5,
+      420.5
+    ],
+    "volume_cm3": 17.9,
+    "mass_g": 18.65,
+    "web_stl": "/models/scara/scara_camera_clamp.stl",
+    "step_file": "cad/step/scara/parts/scara_camera_clamp.step",
+    "print_time_min": 105.93,
+    "stl_file": "cad/stl/scara/scara_camera_clamp.stl",
+    "threemf_file": "cad/3mf/scara/scara_camera_clamp.3mf"
+  },
+  {
+    "name": "scara_usb_webcam",
+    "material": "USB-камера",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      50.9,
+      68.8,
+      24.0
+    ],
+    "center_mm": [
+      182.0,
+      163.0,
+      439.0
+    ],
+    "volume_cm3": 45.02,
+    "mass_g": 65.0,
+    "web_stl": "/models/scara/scara_usb_webcam.stl",
+    "step_file": "cad/step/scara/parts/scara_usb_webcam.step"
+  }
+]

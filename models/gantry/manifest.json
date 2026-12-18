@@ -1,0 +1,854 @@
+[
+  {
+    "name": "gantry_base_x_left",
+    "material": "Алюминий 6063-T5",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      330.0,
+      20.0,
+      20.0
+    ],
+    "center_mm": [
+      175.0,
+      40.0,
+      15.0
+    ],
+    "volume_cm3": 82.42,
+    "mass_g": 222.5,
+    "web_stl": "/models/gantry/gantry_base_x_left.stl",
+    "step_file": "cad/step/gantry/parts/gantry_base_x_left.step"
+  },
+  {
+    "name": "gantry_base_x_right",
+    "material": "Алюминий 6063-T5",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      330.0,
+      20.0,
+      20.0
+    ],
+    "center_mm": [
+      175.0,
+      460.0,
+      15.0
+    ],
+    "volume_cm3": 82.42,
+    "mass_g": 222.5,
+    "web_stl": "/models/gantry/gantry_base_x_right.stl",
+    "step_file": "cad/step/gantry/parts/gantry_base_x_right.step"
+  },
+  {
+    "name": "gantry_base_y_rear",
+    "material": "Алюминий 6063-T5",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      20.0,
+      400.0,
+      20.0
+    ],
+    "center_mm": [
+      20.0,
+      250.0,
+      15.0
+    ],
+    "volume_cm3": 99.9,
+    "mass_g": 269.7,
+    "web_stl": "/models/gantry/gantry_base_y_rear.stl",
+    "step_file": "cad/step/gantry/parts/gantry_base_y_rear.step"
+  },
+  {
+    "name": "gantry_base_y_front",
+    "material": "Алюминий 6063-T5",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      20.0,
+      400.0,
+      20.0
+    ],
+    "center_mm": [
+      330.0,
+      250.0,
+      15.0
+    ],
+    "volume_cm3": 99.9,
+    "mass_g": 269.7,
+    "web_stl": "/models/gantry/gantry_base_y_front.stl",
+    "step_file": "cad/step/gantry/parts/gantry_base_y_front.step"
+  },
+  {
+    "name": "gantry_foot_1",
+    "material": "Резина/TPU",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      24.0,
+      24.0,
+      5.0
+    ],
+    "center_mm": [
+      20.0,
+      40.0,
+      2.5
+    ],
+    "volume_cm3": 2.26,
+    "mass_g": 2.9,
+    "web_stl": "/models/gantry/gantry_foot_1.stl",
+    "step_file": "cad/step/gantry/parts/gantry_foot_1.step"
+  },
+  {
+    "name": "gantry_foot_2",
+    "material": "Резина/TPU",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      24.0,
+      24.0,
+      5.0
+    ],
+    "center_mm": [
+      20.0,
+      460.0,
+      2.5
+    ],
+    "volume_cm3": 2.26,
+    "mass_g": 2.9,
+    "web_stl": "/models/gantry/gantry_foot_2.stl",
+    "step_file": "cad/step/gantry/parts/gantry_foot_2.step"
+  },
+  {
+    "name": "gantry_foot_3",
+    "material": "Резина/TPU",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      24.0,
+      24.0,
+      5.0
+    ],
+    "center_mm": [
+      330.0,
+      40.0,
+      2.5
+    ],
+    "volume_cm3": 2.26,
+    "mass_g": 2.9,
+    "web_stl": "/models/gantry/gantry_foot_3.stl",
+    "step_file": "cad/step/gantry/parts/gantry_foot_3.step"
+  },
+  {
+    "name": "gantry_foot_4",
+    "material": "Резина/TPU",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      24.0,
+      24.0,
+      5.0
+    ],
+    "center_mm": [
+      330.0,
+      460.0,
+      2.5
+    ],
+    "volume_cm3": 2.26,
+    "mass_g": 2.9,
+    "web_stl": "/models/gantry/gantry_foot_4.stl",
+    "step_file": "cad/step/gantry/parts/gantry_foot_4.step"
+  },
+  {
+    "name": "gantry_rail_left",
+    "material": "Алюминий 6063-T5",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      580.0,
+      20.0,
+      20.0
+    ],
+    "center_mm": [
+      300.0,
+      40.0,
+      90.0
+    ],
+    "volume_cm3": 144.85,
+    "mass_g": 391.1,
+    "web_stl": "/models/gantry/gantry_rail_left.stl",
+    "step_file": "cad/step/gantry/parts/gantry_rail_left.step"
+  },
+  {
+    "name": "gantry_rail_right",
+    "material": "Алюминий 6063-T5",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      580.0,
+      20.0,
+      20.0
+    ],
+    "center_mm": [
+      300.0,
+      460.0,
+      90.0
+    ],
+    "volume_cm3": 144.85,
+    "mass_g": 391.1,
+    "web_stl": "/models/gantry/gantry_rail_right.stl",
+    "step_file": "cad/step/gantry/parts/gantry_rail_right.step"
+  },
+  {
+    "name": "gantry_rear_pillar_left",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      75.0,
+      48.0,
+      110.0
+    ],
+    "center_mm": [
+      30.5,
+      40.0,
+      80.0
+    ],
+    "volume_cm3": 267.36,
+    "mass_g": 144.83,
+    "web_stl": "/models/gantry/gantry_rear_pillar_left.stl",
+    "step_file": "cad/step/gantry/parts/gantry_rear_pillar_left.step",
+    "print_time_min": 640.63,
+    "stl_file": "cad/stl/gantry/gantry_rear_pillar_left.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_rear_pillar_left.3mf"
+  },
+  {
+    "name": "gantry_rear_pillar_right",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      75.0,
+      48.0,
+      110.0
+    ],
+    "center_mm": [
+      30.5,
+      460.0,
+      80.0
+    ],
+    "volume_cm3": 267.36,
+    "mass_g": 144.83,
+    "web_stl": "/models/gantry/gantry_rear_pillar_right.stl",
+    "step_file": "cad/step/gantry/parts/gantry_rear_pillar_right.step",
+    "print_time_min": 640.68,
+    "stl_file": "cad/stl/gantry/gantry_rear_pillar_right.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_rear_pillar_right.3mf"
+  },
+  {
+    "name": "gantry_front_gusset_left",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      76.0,
+      32.0,
+      76.0
+    ],
+    "center_mm": [
+      313.0,
+      40.0,
+      63.0
+    ],
+    "volume_cm3": 103.71,
+    "mass_g": 53.41,
+    "web_stl": "/models/gantry/gantry_front_gusset_left.stl",
+    "step_file": "cad/step/gantry/parts/gantry_front_gusset_left.step",
+    "print_time_min": 258.5,
+    "stl_file": "cad/stl/gantry/gantry_front_gusset_left.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_front_gusset_left.3mf"
+  },
+  {
+    "name": "gantry_front_gusset_right",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      76.0,
+      32.0,
+      76.0
+    ],
+    "center_mm": [
+      313.0,
+      460.0,
+      63.0
+    ],
+    "volume_cm3": 103.71,
+    "mass_g": 53.41,
+    "web_stl": "/models/gantry/gantry_front_gusset_right.stl",
+    "step_file": "cad/step/gantry/parts/gantry_front_gusset_right.step",
+    "print_time_min": 258.5,
+    "stl_file": "cad/stl/gantry/gantry_front_gusset_right.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_front_gusset_right.3mf"
+  },
+  {
+    "name": "gantry_front_idler_left",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      34.0,
+      32.0,
+      42.0
+    ],
+    "center_mm": [
+      585.0,
+      40.0,
+      101.0
+    ],
+    "volume_cm3": 28.32,
+    "mass_g": 20.27,
+    "web_stl": "/models/gantry/gantry_front_idler_left.stl",
+    "step_file": "cad/step/gantry/parts/gantry_front_idler_left.step",
+    "print_time_min": 98.03,
+    "stl_file": "cad/stl/gantry/gantry_front_idler_left.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_front_idler_left.3mf"
+  },
+  {
+    "name": "gantry_front_idler_right",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      34.0,
+      32.0,
+      42.0
+    ],
+    "center_mm": [
+      585.0,
+      460.0,
+      101.0
+    ],
+    "volume_cm3": 28.32,
+    "mass_g": 20.27,
+    "web_stl": "/models/gantry/gantry_front_idler_right.stl",
+    "step_file": "cad/step/gantry/parts/gantry_front_idler_right.step",
+    "print_time_min": 98.03,
+    "stl_file": "cad/stl/gantry/gantry_front_idler_right.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_front_idler_right.3mf"
+  },
+  {
+    "name": "gantry_motor_a",
+    "material": "NEMA 17 17HS4401",
+    "color": "#1f2937",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      42.3,
+      42.3,
+      62.0
+    ],
+    "center_mm": [
+      48.0,
+      40.0,
+      104.0
+    ],
+    "volume_cm3": 72.0,
+    "mass_g": 280.0,
+    "web_stl": "/models/gantry/gantry_motor_a.stl",
+    "step_file": "cad/step/gantry/parts/gantry_motor_a.step"
+  },
+  {
+    "name": "gantry_motor_b",
+    "material": "NEMA 17 17HS4401",
+    "color": "#1f2937",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      42.3,
+      42.3,
+      62.0
+    ],
+    "center_mm": [
+      48.0,
+      460.0,
+      104.0
+    ],
+    "volume_cm3": 72.0,
+    "mass_g": 280.0,
+    "web_stl": "/models/gantry/gantry_motor_b.stl",
+    "step_file": "cad/step/gantry/parts/gantry_motor_b.step"
+  },
+  {
+    "name": "gantry_y_car_left",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "bridge",
+    "size_mm": [
+      76.0,
+      34.0,
+      66.0
+    ],
+    "center_mm": [
+      304.0,
+      40.0,
+      99.0
+    ],
+    "volume_cm3": 121.31,
+    "mass_g": 70.67,
+    "web_stl": "/models/gantry/gantry_y_car_left.stl",
+    "step_file": "cad/step/gantry/parts/gantry_y_car_left.step",
+    "print_time_min": 350.43,
+    "stl_file": "cad/stl/gantry/gantry_y_car_left.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_y_car_left.3mf"
+  },
+  {
+    "name": "gantry_y_car_right",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "bridge",
+    "size_mm": [
+      76.0,
+      34.0,
+      66.0
+    ],
+    "center_mm": [
+      304.0,
+      460.0,
+      99.0
+    ],
+    "volume_cm3": 121.31,
+    "mass_g": 70.67,
+    "web_stl": "/models/gantry/gantry_y_car_right.stl",
+    "step_file": "cad/step/gantry/parts/gantry_y_car_right.step",
+    "print_time_min": 350.43,
+    "stl_file": "cad/stl/gantry/gantry_y_car_right.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_y_car_right.3mf"
+  },
+  {
+    "name": "gantry_bridge_2020",
+    "material": "Алюминий 6063-T5",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "bridge",
+    "size_mm": [
+      20.0,
+      420.0,
+      20.0
+    ],
+    "center_mm": [
+      304.0,
+      250.0,
+      122.0
+    ],
+    "volume_cm3": 104.89,
+    "mass_g": 283.2,
+    "web_stl": "/models/gantry/gantry_bridge_2020.stl",
+    "step_file": "cad/step/gantry/parts/gantry_bridge_2020.step"
+  },
+  {
+    "name": "gantry_x_carriage",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "head",
+    "size_mm": [
+      40.0,
+      68.0,
+      111.0
+    ],
+    "center_mm": [
+      304.0,
+      250.0,
+      92.5
+    ],
+    "volume_cm3": 142.62,
+    "mass_g": 98.31,
+    "web_stl": "/models/gantry/gantry_x_carriage.stl",
+    "step_file": "cad/step/gantry/parts/gantry_x_carriage.step",
+    "print_time_min": 441.03,
+    "stl_file": "cad/stl/gantry/gantry_x_carriage.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_x_carriage.3mf"
+  },
+  {
+    "name": "gantry_z_housing",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "head",
+    "size_mm": [
+      26.0,
+      44.0,
+      82.0
+    ],
+    "center_mm": [
+      319.0,
+      250.0,
+      77.0
+    ],
+    "volume_cm3": 36.08,
+    "mass_g": 33.78,
+    "web_stl": "/models/gantry/gantry_z_housing.stl",
+    "step_file": "cad/step/gantry/parts/gantry_z_housing.step",
+    "print_time_min": 200.42,
+    "stl_file": "cad/stl/gantry/gantry_z_housing.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_z_housing.3mf"
+  },
+  {
+    "name": "gantry_z_servo_mg90s",
+    "material": "MG90S",
+    "color": "#2563eb",
+    "printed": false,
+    "group": "head",
+    "size_mm": [
+      32.5,
+      28.5,
+      12.2
+    ],
+    "center_mm": [
+      310.9,
+      267.7,
+      78.0
+    ],
+    "volume_cm3": 6.46,
+    "mass_g": 13.4,
+    "web_stl": "/models/gantry/gantry_z_servo_mg90s.stl",
+    "step_file": "cad/step/gantry/parts/gantry_z_servo_mg90s.step"
+  },
+  {
+    "name": "gantry_z_pinion",
+    "material": "PLA+",
+    "color": "#f59e0b",
+    "printed": true,
+    "group": "head",
+    "size_mm": [
+      31.8,
+      12.0,
+      31.8
+    ],
+    "center_mm": [
+      317.0,
+      250.0,
+      78.0
+    ],
+    "volume_cm3": 5.91,
+    "mass_g": 6.79,
+    "web_stl": "/models/gantry/gantry_z_pinion.stl",
+    "step_file": "cad/step/gantry/parts/gantry_z_pinion.step",
+    "print_time_min": 38.43,
+    "stl_file": "cad/stl/gantry/gantry_z_pinion.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_z_pinion.3mf"
+  },
+  {
+    "name": "gantry_z_rack_slider",
+    "material": "PETG",
+    "color": "#f59e0b",
+    "printed": true,
+    "group": "z_carriage",
+    "size_mm": [
+      28.2,
+      36.4,
+      68.0
+    ],
+    "center_mm": [
+      327.9,
+      250.0,
+      92.7
+    ],
+    "volume_cm3": 12.39,
+    "mass_g": 12.64,
+    "web_stl": "/models/gantry/gantry_z_rack_slider.stl",
+    "step_file": "cad/step/gantry/parts/gantry_z_rack_slider.step",
+    "print_time_min": 103.02,
+    "stl_file": "cad/stl/gantry/gantry_z_rack_slider.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_z_rack_slider.3mf"
+  },
+  {
+    "name": "gantry_magnet_cup",
+    "material": "PETG",
+    "color": "#f59e0b",
+    "printed": true,
+    "group": "z_carriage",
+    "size_mm": [
+      27.6,
+      27.6,
+      18.6
+    ],
+    "center_mm": [
+      328.0,
+      250.0,
+      49.5
+    ],
+    "volume_cm3": 5.35,
+    "mass_g": 8.37,
+    "web_stl": "/models/gantry/gantry_magnet_cup.stl",
+    "step_file": "cad/step/gantry/parts/gantry_magnet_cup.step",
+    "print_time_min": 64.38,
+    "stl_file": "cad/stl/gantry/gantry_magnet_cup.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_magnet_cup.3mf"
+  },
+  {
+    "name": "gantry_electromagnet_p20",
+    "material": "P20/15 12В",
+    "color": "#64748b",
+    "printed": false,
+    "group": "z_carriage",
+    "size_mm": [
+      20.0,
+      20.0,
+      15.0
+    ],
+    "center_mm": [
+      328.0,
+      250.0,
+      47.7
+    ],
+    "volume_cm3": 4.71,
+    "mass_g": 28.0,
+    "web_stl": "/models/gantry/gantry_electromagnet_p20.stl",
+    "step_file": "cad/step/gantry/parts/gantry_electromagnet_p20.step"
+  },
+  {
+    "name": "gantry_operator_deck",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      126.0,
+      216.0,
+      42.0
+    ],
+    "center_mm": [
+      140.0,
+      275.0,
+      26.0
+    ],
+    "volume_cm3": 206.85,
+    "mass_g": 180.69,
+    "web_stl": "/models/gantry/gantry_operator_deck.stl",
+    "step_file": "cad/step/gantry/parts/gantry_operator_deck.step",
+    "print_time_min": 931.13,
+    "stl_file": "cad/stl/gantry/gantry_operator_deck.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_operator_deck.3mf"
+  },
+  {
+    "name": "gantry_estop_button",
+    "material": "LA38 22мм",
+    "color": "#dc2626",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      38.0,
+      38.0,
+      56.0
+    ],
+    "center_mm": [
+      116.0,
+      203.0,
+      39.0
+    ],
+    "volume_cm3": 57.42,
+    "mass_g": 72.9,
+    "web_stl": "/models/gantry/gantry_estop_button.stl",
+    "step_file": "cad/step/gantry/parts/gantry_estop_button.step"
+  },
+  {
+    "name": "gantry_breadboard_400",
+    "material": "Макетка 400",
+    "color": "#f8fafc",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      55.0,
+      83.0,
+      9.5
+    ],
+    "center_mm": [
+      164.0,
+      327.0,
+      13.8
+    ],
+    "volume_cm3": 43.37,
+    "mass_g": 55.1,
+    "web_stl": "/models/gantry/gantry_breadboard_400.stl",
+    "step_file": "cad/step/gantry/parts/gantry_breadboard_400.step"
+  },
+  {
+    "name": "gantry_black_pill",
+    "material": "STM32F411",
+    "color": "#111827",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      21.0,
+      53.3,
+      4.8
+    ],
+    "center_mm": [
+      156.0,
+      258.9,
+      17.4
+    ],
+    "volume_cm3": 2.0,
+    "mass_g": 2.5,
+    "web_stl": "/models/gantry/gantry_black_pill.stl",
+    "step_file": "cad/step/gantry/parts/gantry_black_pill.step"
+  },
+  {
+    "name": "gantry_battery_tray",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      44.0,
+      114.0,
+      21.0
+    ],
+    "center_mm": [
+      140.0,
+      115.0,
+      15.5
+    ],
+    "volume_cm3": 24.55,
+    "mass_g": 27.57,
+    "web_stl": "/models/gantry/gantry_battery_tray.stl",
+    "step_file": "cad/step/gantry/parts/gantry_battery_tray.step",
+    "print_time_min": 130.65,
+    "stl_file": "cad/stl/gantry/gantry_battery_tray.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_battery_tray.3mf"
+  },
+  {
+    "name": "gantry_lipo_3s",
+    "material": "LiPo 3S XT60",
+    "color": "#eab308",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      36.0,
+      106.0,
+      26.0
+    ],
+    "center_mm": [
+      140.0,
+      115.0,
+      21.0
+    ],
+    "volume_cm3": 99.13,
+    "mass_g": 145.0,
+    "web_stl": "/models/gantry/gantry_lipo_3s.stl",
+    "step_file": "cad/step/gantry/parts/gantry_lipo_3s.step"
+  },
+  {
+    "name": "gantry_cam_mast_lower",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      44.0,
+      34.0,
+      195.0
+    ],
+    "center_mm": [
+      190.0,
+      40.0,
+      122.5
+    ],
+    "volume_cm3": 91.74,
+    "mass_g": 68.64,
+    "web_stl": "/models/gantry/gantry_cam_mast_lower.stl",
+    "step_file": "cad/step/gantry/parts/gantry_cam_mast_lower.step",
+    "print_time_min": 327.05,
+    "stl_file": "cad/stl/gantry/gantry_cam_mast_lower.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_cam_mast_lower.3mf"
+  },
+  {
+    "name": "gantry_cam_mast_upper",
+    "material": "PETG",
+    "color": "#0ea5e9",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      44.0,
+      34.0,
+      195.0
+    ],
+    "center_mm": [
+      190.0,
+      40.0,
+      317.5
+    ],
+    "volume_cm3": 91.74,
+    "mass_g": 68.64,
+    "web_stl": "/models/gantry/gantry_cam_mast_upper.stl",
+    "step_file": "cad/step/gantry/parts/gantry_cam_mast_upper.step",
+    "print_time_min": 327.05,
+    "stl_file": "cad/stl/gantry/gantry_cam_mast_upper.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_cam_mast_upper.3mf"
+  },
+  {
+    "name": "gantry_camera_clamp",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      68.1,
+      63.9,
+      27.0
+    ],
+    "center_mm": [
+      197.8,
+      46.2,
+      428.5
+    ],
+    "volume_cm3": 17.9,
+    "mass_g": 18.87,
+    "web_stl": "/models/gantry/gantry_camera_clamp.stl",
+    "step_file": "cad/step/gantry/parts/gantry_camera_clamp.step",
+    "print_time_min": 106.48,
+    "stl_file": "cad/stl/gantry/gantry_camera_clamp.stl",
+    "threemf_file": "cad/3mf/gantry/gantry_camera_clamp.3mf"
+  },
+  {
+    "name": "gantry_usb_webcam",
+    "material": "USB-камера",
+    "color": "#1e293b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      60.8,
+      65.3,
+      24.0
+    ],
+    "center_mm": [
+      208.0,
+      55.0,
+      447.0
+    ],
+    "volume_cm3": 45.02,
+    "mass_g": 65.0,
+    "web_stl": "/models/gantry/gantry_usb_webcam.stl",
+    "step_file": "cad/step/gantry/parts/gantry_usb_webcam.step"
+  }
+]
