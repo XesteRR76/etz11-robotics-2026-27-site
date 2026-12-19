@@ -15,8 +15,8 @@
       30.0,
       15.0
     ],
-    "volume_cm3": 81.42,
-    "mass_g": 219.8,
+    "volume_cm3": 62.03,
+    "mass_g": 167.5,
     "web_stl": "/models/xyz/xyz_base_x_left.stl",
     "step_file": "cad/step/xyz/parts/xyz_base_x_left.step"
   },
@@ -36,8 +36,8 @@
       470.0,
       15.0
     ],
-    "volume_cm3": 81.42,
-    "mass_g": 219.8,
+    "volume_cm3": 62.03,
+    "mass_g": 167.5,
     "web_stl": "/models/xyz/xyz_base_x_right.stl",
     "step_file": "cad/step/xyz/parts/xyz_base_x_right.step"
   },
@@ -49,7 +49,7 @@
     "group": "base",
     "size_mm": [
       20.0,
-      420.0,
+      419.8,
       20.0
     ],
     "center_mm": [
@@ -57,8 +57,8 @@
       250.0,
       15.0
     ],
-    "volume_cm3": 104.89,
-    "mass_g": 283.2,
+    "volume_cm3": 79.87,
+    "mass_g": 215.7,
     "web_stl": "/models/xyz/xyz_base_y_rear.stl",
     "step_file": "cad/step/xyz/parts/xyz_base_y_rear.step"
   },
@@ -70,7 +70,7 @@
     "group": "base",
     "size_mm": [
       20.0,
-      420.0,
+      419.8,
       20.0
     ],
     "center_mm": [
@@ -78,10 +78,94 @@
       250.0,
       15.0
     ],
-    "volume_cm3": 104.89,
-    "mass_g": 283.2,
+    "volume_cm3": 79.87,
+    "mass_g": 215.7,
     "web_stl": "/models/xyz/xyz_base_y_front.stl",
     "step_file": "cad/step/xyz/parts/xyz_base_y_front.step"
+  },
+  {
+    "name": "xyz_corner_1",
+    "material": "Алюминий уголок",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      28.0,
+      28.0,
+      18.0
+    ],
+    "center_mm": [
+      46.1,
+      54.1,
+      15.0
+    ],
+    "volume_cm3": 5.02,
+    "mass_g": 13.6,
+    "web_stl": "/models/xyz/xyz_corner_1.stl",
+    "step_file": "cad/step/xyz/parts/xyz_corner_1.step"
+  },
+  {
+    "name": "xyz_corner_2",
+    "material": "Алюминий уголок",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      28.0,
+      28.0,
+      18.0
+    ],
+    "center_mm": [
+      303.9,
+      54.1,
+      15.0
+    ],
+    "volume_cm3": 5.02,
+    "mass_g": 13.6,
+    "web_stl": "/models/xyz/xyz_corner_2.stl",
+    "step_file": "cad/step/xyz/parts/xyz_corner_2.step"
+  },
+  {
+    "name": "xyz_corner_3",
+    "material": "Алюминий уголок",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      28.0,
+      28.0,
+      18.0
+    ],
+    "center_mm": [
+      303.9,
+      445.9,
+      15.0
+    ],
+    "volume_cm3": 5.02,
+    "mass_g": 13.6,
+    "web_stl": "/models/xyz/xyz_corner_3.stl",
+    "step_file": "cad/step/xyz/parts/xyz_corner_3.step"
+  },
+  {
+    "name": "xyz_corner_4",
+    "material": "Алюминий уголок",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      28.0,
+      28.0,
+      18.0
+    ],
+    "center_mm": [
+      46.1,
+      445.9,
+      15.0
+    ],
+    "volume_cm3": 5.02,
+    "mass_g": 13.6,
+    "web_stl": "/models/xyz/xyz_corner_4.stl",
+    "step_file": "cad/step/xyz/parts/xyz_corner_4.step"
   },
   {
     "name": "xyz_foot_1",
@@ -99,8 +183,8 @@
       30.0,
       2.5
     ],
-    "volume_cm3": 2.26,
-    "mass_g": 2.9,
+    "volume_cm3": 2.24,
+    "mass_g": 2.8,
     "web_stl": "/models/xyz/xyz_foot_1.stl",
     "step_file": "cad/step/xyz/parts/xyz_foot_1.step"
   },
@@ -120,8 +204,8 @@
       470.0,
       2.5
     ],
-    "volume_cm3": 2.26,
-    "mass_g": 2.9,
+    "volume_cm3": 2.24,
+    "mass_g": 2.8,
     "web_stl": "/models/xyz/xyz_foot_2.stl",
     "step_file": "cad/step/xyz/parts/xyz_foot_2.step"
   },
@@ -141,8 +225,8 @@
       30.0,
       2.5
     ],
-    "volume_cm3": 2.26,
-    "mass_g": 2.9,
+    "volume_cm3": 2.24,
+    "mass_g": 2.8,
     "web_stl": "/models/xyz/xyz_foot_3.stl",
     "step_file": "cad/step/xyz/parts/xyz_foot_3.step"
   },
@@ -162,10 +246,58 @@
       470.0,
       2.5
     ],
-    "volume_cm3": 2.26,
-    "mass_g": 2.9,
+    "volume_cm3": 2.24,
+    "mass_g": 2.8,
     "web_stl": "/models/xyz/xyz_foot_4.stl",
     "step_file": "cad/step/xyz/parts/xyz_foot_4.step"
+  },
+  {
+    "name": "xyz_battery_bridge",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      150.0,
+      132.0,
+      4.9
+    ],
+    "center_mm": [
+      87.0,
+      108.0,
+      27.5
+    ],
+    "volume_cm3": 77.63,
+    "mass_g": 54.31,
+    "web_stl": "/models/xyz/xyz_battery_bridge.stl",
+    "step_file": "cad/step/xyz/parts/xyz_battery_bridge.step",
+    "print_time_min": 321.58,
+    "stl_file": "cad/stl/xyz/xyz_battery_bridge.stl",
+    "threemf_file": "cad/3mf/xyz/xyz_battery_bridge.3mf"
+  },
+  {
+    "name": "xyz_deck_bridge",
+    "material": "PETG",
+    "color": "#0284c7",
+    "printed": true,
+    "group": "base",
+    "size_mm": [
+      150.0,
+      236.0,
+      4.9
+    ],
+    "center_mm": [
+      87.0,
+      294.0,
+      27.5
+    ],
+    "volume_cm3": 135.33,
+    "mass_g": 93.56,
+    "web_stl": "/models/xyz/xyz_deck_bridge.stl",
+    "step_file": "cad/step/xyz/parts/xyz_deck_bridge.step",
+    "print_time_min": 557.12,
+    "stl_file": "cad/stl/xyz/xyz_deck_bridge.stl",
+    "threemf_file": "cad/3mf/xyz/xyz_deck_bridge.3mf"
   },
   {
     "name": "xyz_y_tower_left",
@@ -176,18 +308,18 @@
     "size_mm": [
       86.0,
       44.0,
-      160.0
+      164.0
     ],
     "center_mm": [
-      285.0,
+      259.0,
       30.0,
-      105.0
+      107.0
     ],
-    "volume_cm3": 318.71,
-    "mass_g": 152.0,
+    "volume_cm3": 275.25,
+    "mass_g": 136.51,
     "web_stl": "/models/xyz/xyz_y_tower_left.stl",
     "step_file": "cad/step/xyz/parts/xyz_y_tower_left.step",
-    "print_time_min": 697.7,
+    "print_time_min": 661.08,
     "stl_file": "cad/stl/xyz/xyz_y_tower_left.stl",
     "threemf_file": "cad/3mf/xyz/xyz_y_tower_left.3mf"
   },
@@ -200,18 +332,18 @@
     "size_mm": [
       86.0,
       32.0,
-      160.0
+      164.0
     ],
     "center_mm": [
-      285.0,
+      259.0,
       470.0,
-      105.0
+      107.0
     ],
-    "volume_cm3": 307.14,
-    "mass_g": 138.99,
+    "volume_cm3": 263.5,
+    "mass_g": 123.79,
     "web_stl": "/models/xyz/xyz_y_tower_right.stl",
     "step_file": "cad/step/xyz/parts/xyz_y_tower_right.step",
-    "print_time_min": 630.28,
+    "print_time_min": 570.55,
     "stl_file": "cad/stl/xyz/xyz_y_tower_right.stl",
     "threemf_file": "cad/3mf/xyz/xyz_y_tower_right.3mf"
   },
@@ -227,9 +359,9 @@
       8.0
     ],
     "center_mm": [
-      285.0,
+      259.0,
       250.0,
-      95.0
+      100.0
     ],
     "volume_cm3": 22.12,
     "mass_g": 173.6,
@@ -248,9 +380,9 @@
       8.0
     ],
     "center_mm": [
-      285.0,
+      259.0,
       250.0,
-      165.0
+      172.0
     ],
     "volume_cm3": 22.12,
     "mass_g": 173.6,
@@ -265,18 +397,123 @@
     "group": "base",
     "size_mm": [
       62.0,
-      42.3,
+      47.4,
       42.3
     ],
     "center_mm": [
-      238.0,
-      30.0,
-      130.0
+      211.8,
+      32.5,
+      70.0
     ],
-    "volume_cm3": 72.0,
+    "volume_cm3": 71.08,
     "mass_g": 280.0,
     "web_stl": "/models/xyz/xyz_motor_y.stl",
     "step_file": "cad/step/xyz/parts/xyz_motor_y.step"
+  },
+  {
+    "name": "xyz_pulley_y_20t",
+    "material": "Алюминий 20T",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "center_mm": [
+      243.0,
+      30.0,
+      70.0
+    ],
+    "volume_cm3": 2.34,
+    "mass_g": 6.3,
+    "web_stl": "/models/xyz/xyz_pulley_y_20t.stl",
+    "step_file": "cad/step/xyz/parts/xyz_pulley_y_20t.step"
+  },
+  {
+    "name": "xyz_idler_y",
+    "material": "Ролик GT2 d3",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      8.6,
+      18.0,
+      18.0
+    ],
+    "center_mm": [
+      239.3,
+      470.0,
+      70.0
+    ],
+    "volume_cm3": 1.19,
+    "mass_g": 1.5,
+    "web_stl": "/models/xyz/xyz_idler_y.stl",
+    "step_file": "cad/step/xyz/parts/xyz_idler_y.step"
+  },
+  {
+    "name": "xyz_belt_y_1",
+    "material": "Ремень GT2-6",
+    "color": "#18181b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      6.0,
+      404.0,
+      1.4
+    ],
+    "center_mm": [
+      239.0,
+      250.0,
+      63.6
+    ],
+    "volume_cm3": 3.39,
+    "mass_g": 4.3,
+    "web_stl": "/models/xyz/xyz_belt_y_1.stl",
+    "step_file": "cad/step/xyz/parts/xyz_belt_y_1.step"
+  },
+  {
+    "name": "xyz_belt_y_2",
+    "material": "Ремень GT2-6",
+    "color": "#18181b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      6.0,
+      404.0,
+      1.4
+    ],
+    "center_mm": [
+      239.0,
+      250.0,
+      76.4
+    ],
+    "volume_cm3": 3.39,
+    "mass_g": 4.3,
+    "web_stl": "/models/xyz/xyz_belt_y_2.stl",
+    "step_file": "cad/step/xyz/parts/xyz_belt_y_2.step"
+  },
+  {
+    "name": "xyz_endstop_y",
+    "material": "KW11-3Z NC",
+    "color": "#334155",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      21.0,
+      6.5,
+      11.3
+    ],
+    "center_mm": [
+      249.5,
+      50.5,
+      47.7
+    ],
+    "volume_cm3": 1.42,
+    "mass_g": 1.8,
+    "web_stl": "/models/xyz/xyz_endstop_y.stl",
+    "step_file": "cad/step/xyz/parts/xyz_endstop_y.step"
   },
   {
     "name": "xyz_y_carriage",
@@ -285,22 +522,106 @@
     "printed": true,
     "group": "y_carriage",
     "size_mm": [
-      86.0,
-      94.0,
-      104.0
+      80.0,
+      101.0,
+      110.0
     ],
     "center_mm": [
-      285.0,
-      253.0,
-      132.0
+      251.0,
+      260.5,
+      141.0
     ],
-    "volume_cm3": 508.25,
-    "mass_g": 255.49,
+    "volume_cm3": 323.91,
+    "mass_g": 209.73,
     "web_stl": "/models/xyz/xyz_y_carriage.stl",
     "step_file": "cad/step/xyz/parts/xyz_y_carriage.step",
-    "print_time_min": 1188.7,
+    "print_time_min": 945.6,
     "stl_file": "cad/stl/xyz/xyz_y_carriage.stl",
     "threemf_file": "cad/3mf/xyz/xyz_y_carriage.3mf"
+  },
+  {
+    "name": "xyz_lm8uu_1",
+    "material": "Сталь LM8UU",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "y_carriage",
+    "size_mm": [
+      14.9,
+      24.0,
+      15.0
+    ],
+    "center_mm": [
+      259.0,
+      222.1,
+      100.0
+    ],
+    "volume_cm3": 2.96,
+    "mass_g": 23.2,
+    "web_stl": "/models/xyz/xyz_lm8uu_1.stl",
+    "step_file": "cad/step/xyz/parts/xyz_lm8uu_1.step"
+  },
+  {
+    "name": "xyz_lm8uu_2",
+    "material": "Сталь LM8UU",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "y_carriage",
+    "size_mm": [
+      14.9,
+      24.0,
+      15.0
+    ],
+    "center_mm": [
+      259.0,
+      277.9,
+      100.0
+    ],
+    "volume_cm3": 2.96,
+    "mass_g": 23.2,
+    "web_stl": "/models/xyz/xyz_lm8uu_2.stl",
+    "step_file": "cad/step/xyz/parts/xyz_lm8uu_2.step"
+  },
+  {
+    "name": "xyz_lm8uu_3",
+    "material": "Сталь LM8UU",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "y_carriage",
+    "size_mm": [
+      14.9,
+      24.0,
+      15.0
+    ],
+    "center_mm": [
+      259.0,
+      222.1,
+      172.0
+    ],
+    "volume_cm3": 2.96,
+    "mass_g": 23.2,
+    "web_stl": "/models/xyz/xyz_lm8uu_3.stl",
+    "step_file": "cad/step/xyz/parts/xyz_lm8uu_3.step"
+  },
+  {
+    "name": "xyz_lm8uu_4",
+    "material": "Сталь LM8UU",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "y_carriage",
+    "size_mm": [
+      14.9,
+      24.0,
+      15.0
+    ],
+    "center_mm": [
+      259.0,
+      277.9,
+      172.0
+    ],
+    "volume_cm3": 2.96,
+    "mass_g": 23.2,
+    "web_stl": "/models/xyz/xyz_lm8uu_4.stl",
+    "step_file": "cad/step/xyz/parts/xyz_lm8uu_4.step"
   },
   {
     "name": "xyz_motor_x",
@@ -310,18 +631,60 @@
     "group": "y_carriage",
     "size_mm": [
       42.3,
-      62.0,
-      42.3
+      47.4,
+      62.0
     ],
     "center_mm": [
-      285.0,
-      291.0,
-      137.0
+      233.0,
+      289.4,
+      205.1
     ],
-    "volume_cm3": 72.0,
+    "volume_cm3": 71.08,
     "mass_g": 280.0,
     "web_stl": "/models/xyz/xyz_motor_x.stl",
     "step_file": "cad/step/xyz/parts/xyz_motor_x.step"
+  },
+  {
+    "name": "xyz_pulley_x_20t",
+    "material": "Алюминий 20T",
+    "color": "#94a3b8",
+    "printed": false,
+    "group": "y_carriage",
+    "size_mm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "center_mm": [
+      233.0,
+      292.0,
+      180.0
+    ],
+    "volume_cm3": 2.34,
+    "mass_g": 6.3,
+    "web_stl": "/models/xyz/xyz_pulley_x_20t.stl",
+    "step_file": "cad/step/xyz/parts/xyz_pulley_x_20t.step"
+  },
+  {
+    "name": "xyz_endstop_x",
+    "material": "KW11-3Z NC",
+    "color": "#334155",
+    "printed": false,
+    "group": "y_carriage",
+    "size_mm": [
+      21.0,
+      6.5,
+      11.3
+    ],
+    "center_mm": [
+      231.5,
+      228.0,
+      191.8
+    ],
+    "volume_cm3": 1.42,
+    "mass_g": 1.8,
+    "web_stl": "/models/xyz/xyz_endstop_x.stl",
+    "step_file": "cad/step/xyz/parts/xyz_endstop_x.step"
   },
   {
     "name": "xyz_vwheel_1",
@@ -330,17 +693,17 @@
     "printed": false,
     "group": "y_carriage",
     "size_mm": [
-      23.9,
-      10.2,
-      23.9
+      23.4,
+      10.3,
+      23.4
     ],
     "center_mm": [
-      251.0,
+      239.0,
       250.0,
-      151.9
+      156.1
     ],
-    "volume_cm3": 4.38,
-    "mass_g": 6.2,
+    "volume_cm3": 3.4,
+    "mass_g": 4.8,
     "web_stl": "/models/xyz/xyz_vwheel_1.stl",
     "step_file": "cad/step/xyz/parts/xyz_vwheel_1.step"
   },
@@ -351,17 +714,17 @@
     "printed": false,
     "group": "y_carriage",
     "size_mm": [
-      23.9,
-      10.2,
-      23.9
+      23.4,
+      10.3,
+      23.4
     ],
     "center_mm": [
-      319.0,
+      279.0,
       250.0,
-      151.9
+      156.1
     ],
-    "volume_cm3": 4.38,
-    "mass_g": 6.2,
+    "volume_cm3": 3.4,
+    "mass_g": 4.8,
     "web_stl": "/models/xyz/xyz_vwheel_2.stl",
     "step_file": "cad/step/xyz/parts/xyz_vwheel_2.step"
   },
@@ -372,17 +735,17 @@
     "printed": false,
     "group": "y_carriage",
     "size_mm": [
-      23.9,
-      10.2,
-      23.9
+      23.4,
+      10.3,
+      23.4
     ],
     "center_mm": [
-      251.0,
+      239.0,
       250.0,
-      112.1
+      115.9
     ],
-    "volume_cm3": 4.38,
-    "mass_g": 6.2,
+    "volume_cm3": 3.4,
+    "mass_g": 4.8,
     "web_stl": "/models/xyz/xyz_vwheel_3.stl",
     "step_file": "cad/step/xyz/parts/xyz_vwheel_3.step"
   },
@@ -393,17 +756,17 @@
     "printed": false,
     "group": "y_carriage",
     "size_mm": [
-      23.9,
-      10.2,
-      23.9
+      23.4,
+      10.3,
+      23.4
     ],
     "center_mm": [
-      319.0,
+      279.0,
       250.0,
-      112.1
+      115.9
     ],
-    "volume_cm3": 4.38,
-    "mass_g": 6.2,
+    "volume_cm3": 3.4,
+    "mass_g": 4.8,
     "web_stl": "/models/xyz/xyz_vwheel_4.stl",
     "step_file": "cad/step/xyz/parts/xyz_vwheel_4.step"
   },
@@ -414,17 +777,17 @@
     "printed": false,
     "group": "x_boom",
     "size_mm": [
-      330.0,
+      290.8,
       20.0,
       20.0
     ],
     "center_mm": [
-      168.0,
+      146.1,
       250.0,
-      132.0
+      136.0
     ],
-    "volume_cm3": 82.42,
-    "mass_g": 222.5,
+    "volume_cm3": 55.33,
+    "mass_g": 149.4,
     "web_stl": "/models/xyz/xyz_x_boom.stl",
     "step_file": "cad/step/xyz/parts/xyz_x_boom.step"
   },
@@ -435,22 +798,43 @@
     "printed": true,
     "group": "x_boom",
     "size_mm": [
-      23.0,
+      13.0,
       44.0,
       84.0
     ],
     "center_mm": [
-      309.5,
+      291.2,
       250.0,
-      97.0
+      108.0
     ],
-    "volume_cm3": 28.24,
-    "mass_g": 18.97,
+    "volume_cm3": 21.94,
+    "mass_g": 14.95,
     "web_stl": "/models/xyz/xyz_boom_tip_bracket.stl",
     "step_file": "cad/step/xyz/parts/xyz_boom_tip_bracket.step",
-    "print_time_min": 113.92,
+    "print_time_min": 93.12,
     "stl_file": "cad/stl/xyz/xyz_boom_tip_bracket.stl",
     "threemf_file": "cad/3mf/xyz/xyz_boom_tip_bracket.3mf"
+  },
+  {
+    "name": "xyz_belt_x",
+    "material": "Ремень GT2-6",
+    "color": "#18181b",
+    "printed": false,
+    "group": "x_boom",
+    "size_mm": [
+      259.1,
+      1.4,
+      6.0
+    ],
+    "center_mm": [
+      136.2,
+      261.4,
+      136.0
+    ],
+    "volume_cm3": 2.18,
+    "mass_g": 2.8,
+    "web_stl": "/models/xyz/xyz_belt_x.stl",
+    "step_file": "cad/step/xyz/parts/xyz_belt_x.step"
   },
   {
     "name": "xyz_z_housing",
@@ -459,22 +843,64 @@
     "printed": true,
     "group": "x_boom",
     "size_mm": [
-      26.0,
-      44.0,
+      48.0,
+      49.5,
       82.0
     ],
     "center_mm": [
-      325.0,
-      250.0,
-      77.0
+      321.8,
+      252.8,
+      107.0
     ],
-    "volume_cm3": 36.08,
-    "mass_g": 33.78,
+    "volume_cm3": 38.13,
+    "mass_g": 34.75,
     "web_stl": "/models/xyz/xyz_z_housing.stl",
     "step_file": "cad/step/xyz/parts/xyz_z_housing.step",
-    "print_time_min": 200.47,
+    "print_time_min": 172.15,
     "stl_file": "cad/stl/xyz/xyz_z_housing.stl",
     "threemf_file": "cad/3mf/xyz/xyz_z_housing.3mf"
+  },
+  {
+    "name": "xyz_z_rod_1",
+    "material": "Стеклопластик Ø4",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "x_boom",
+    "size_mm": [
+      4.0,
+      4.0,
+      82.0
+    ],
+    "center_mm": [
+      309.8,
+      235.0,
+      107.0
+    ],
+    "volume_cm3": 1.03,
+    "mass_g": 1.3,
+    "web_stl": "/models/xyz/xyz_z_rod_1.stl",
+    "step_file": "cad/step/xyz/parts/xyz_z_rod_1.step"
+  },
+  {
+    "name": "xyz_z_rod_2",
+    "material": "Стеклопластик Ø4",
+    "color": "#cbd5e1",
+    "printed": false,
+    "group": "x_boom",
+    "size_mm": [
+      4.0,
+      4.0,
+      82.0
+    ],
+    "center_mm": [
+      309.8,
+      265.0,
+      107.0
+    ],
+    "volume_cm3": 1.03,
+    "mass_g": 1.3,
+    "web_stl": "/models/xyz/xyz_z_rod_2.stl",
+    "step_file": "cad/step/xyz/parts/xyz_z_rod_2.step"
   },
   {
     "name": "xyz_z_servo_mg90s",
@@ -488,9 +914,9 @@
       12.2
     ],
     "center_mm": [
-      316.9,
-      267.7,
-      78.0
+      329.9,
+      266.2,
+      108.0
     ],
     "volume_cm3": 6.46,
     "mass_g": 13.4,
@@ -504,22 +930,43 @@
     "printed": true,
     "group": "x_boom",
     "size_mm": [
-      31.8,
-      12.0,
-      31.8
+      27.6,
+      11.0,
+      27.6
     ],
     "center_mm": [
-      323.0,
-      250.0,
-      78.0
+      336.0,
+      248.2,
+      108.0
     ],
-    "volume_cm3": 5.91,
-    "mass_g": 6.79,
+    "volume_cm3": 4.14,
+    "mass_g": 4.99,
     "web_stl": "/models/xyz/xyz_z_pinion.stl",
     "step_file": "cad/step/xyz/parts/xyz_z_pinion.step",
-    "print_time_min": 38.43,
+    "print_time_min": 33.15,
     "stl_file": "cad/stl/xyz/xyz_z_pinion.stl",
     "threemf_file": "cad/3mf/xyz/xyz_z_pinion.3mf"
+  },
+  {
+    "name": "xyz_endstop_z",
+    "material": "KW11-3Z NC",
+    "color": "#334155",
+    "printed": false,
+    "group": "x_boom",
+    "size_mm": [
+      21.0,
+      6.5,
+      11.3
+    ],
+    "center_mm": [
+      310.3,
+      236.0,
+      153.7
+    ],
+    "volume_cm3": 1.42,
+    "mass_g": 1.8,
+    "web_stl": "/models/xyz/xyz_endstop_z.stl",
+    "step_file": "cad/step/xyz/parts/xyz_endstop_z.step"
   },
   {
     "name": "xyz_z_rack_slider",
@@ -528,20 +975,20 @@
     "printed": true,
     "group": "z_carriage",
     "size_mm": [
-      28.2,
-      36.4,
-      68.0
+      27.5,
+      38.0,
+      112.0
     ],
     "center_mm": [
-      333.9,
+      319.6,
       250.0,
-      92.7
+      114.7
     ],
-    "volume_cm3": 12.39,
-    "mass_g": 12.64,
+    "volume_cm3": 11.19,
+    "mass_g": 17.04,
     "web_stl": "/models/xyz/xyz_z_rack_slider.stl",
     "step_file": "cad/step/xyz/parts/xyz_z_rack_slider.step",
-    "print_time_min": 103.02,
+    "print_time_min": 126.87,
     "stl_file": "cad/stl/xyz/xyz_z_rack_slider.stl",
     "threemf_file": "cad/3mf/xyz/xyz_z_rack_slider.3mf"
   },
@@ -554,18 +1001,18 @@
     "size_mm": [
       27.6,
       27.6,
-      18.6
+      18.5
     ],
     "center_mm": [
-      334.0,
+      319.8,
       250.0,
       49.5
     ],
-    "volume_cm3": 5.35,
-    "mass_g": 8.37,
+    "volume_cm3": 5.81,
+    "mass_g": 7.93,
     "web_stl": "/models/xyz/xyz_magnet_cup.stl",
     "step_file": "cad/step/xyz/parts/xyz_magnet_cup.step",
-    "print_time_min": 64.38,
+    "print_time_min": 40.2,
     "stl_file": "cad/stl/xyz/xyz_magnet_cup.stl",
     "threemf_file": "cad/3mf/xyz/xyz_magnet_cup.3mf"
   },
@@ -581,7 +1028,7 @@
       15.0
     ],
     "center_mm": [
-      334.0,
+      319.8,
       250.0,
       47.7
     ],
@@ -603,37 +1050,100 @@
     ],
     "center_mm": [
       95.0,
-      265.0,
-      46.0
+      294.0,
+      51.0
     ],
-    "volume_cm3": 206.85,
-    "mass_g": 180.69,
+    "volume_cm3": 224.89,
+    "mass_g": 182.15,
     "web_stl": "/models/xyz/xyz_operator_deck.stl",
     "step_file": "cad/step/xyz/parts/xyz_operator_deck.step",
-    "print_time_min": 931.57,
+    "print_time_min": 976.5,
     "stl_file": "cad/stl/xyz/xyz_operator_deck.stl",
     "threemf_file": "cad/3mf/xyz/xyz_operator_deck.3mf"
   },
   {
     "name": "xyz_estop_button",
-    "material": "LA38 22мм",
+    "material": "LAY5-BS542 22мм",
     "color": "#dc2626",
     "printed": false,
     "group": "base",
     "size_mm": [
-      38.0,
-      38.0,
-      56.0
+      38.1,
+      38.1,
+      49.8
     ],
     "center_mm": [
-      71.0,
-      193.0,
-      59.0
+      119.0,
+      222.0,
+      66.8
     ],
-    "volume_cm3": 57.42,
-    "mass_g": 72.9,
+    "volume_cm3": 43.88,
+    "mass_g": 55.7,
     "web_stl": "/models/xyz/xyz_estop_button.stl",
     "step_file": "cad/step/xyz/parts/xyz_estop_button.step"
+  },
+  {
+    "name": "xyz_start_button",
+    "material": "Кнопка Старт",
+    "color": "#2563eb",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      10.0,
+      10.0,
+      7.5
+    ],
+    "center_mm": [
+      73.0,
+      222.0,
+      75.8
+    ],
+    "volume_cm3": 0.4,
+    "mass_g": 0.5,
+    "web_stl": "/models/xyz/xyz_start_button.stl",
+    "step_file": "cad/step/xyz/parts/xyz_start_button.step"
+  },
+  {
+    "name": "xyz_led_red",
+    "material": "LED Красный",
+    "color": "#ef4444",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      6.4,
+      6.4,
+      6.7
+    ],
+    "center_mm": [
+      55.0,
+      212.0,
+      75.5
+    ],
+    "volume_cm3": 0.13,
+    "mass_g": 0.2,
+    "web_stl": "/models/xyz/xyz_led_red.stl",
+    "step_file": "cad/step/xyz/parts/xyz_led_red.step"
+  },
+  {
+    "name": "xyz_led_green",
+    "material": "LED Зелёный",
+    "color": "#22c55e",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      6.4,
+      6.4,
+      6.7
+    ],
+    "center_mm": [
+      55.0,
+      232.0,
+      75.5
+    ],
+    "volume_cm3": 0.13,
+    "mass_g": 0.2,
+    "web_stl": "/models/xyz/xyz_led_green.stl",
+    "step_file": "cad/step/xyz/parts/xyz_led_green.step"
   },
   {
     "name": "xyz_breadboard_400",
@@ -648,11 +1158,11 @@
     ],
     "center_mm": [
       119.0,
-      317.0,
-      33.8
+      346.0,
+      38.9
     ],
-    "volume_cm3": 43.37,
-    "mass_g": 55.1,
+    "volume_cm3": 43.12,
+    "mass_g": 54.8,
     "web_stl": "/models/xyz/xyz_breadboard_400.stl",
     "step_file": "cad/step/xyz/parts/xyz_breadboard_400.step"
   },
@@ -668,14 +1178,77 @@
       4.8
     ],
     "center_mm": [
-      111.0,
-      248.9,
-      37.4
+      117.0,
+      277.9,
+      43.6
     ],
-    "volume_cm3": 2.0,
-    "mass_g": 2.5,
+    "volume_cm3": 2.54,
+    "mass_g": 3.2,
     "web_stl": "/models/xyz/xyz_black_pill.stl",
     "step_file": "cad/step/xyz/parts/xyz_black_pill.step"
+  },
+  {
+    "name": "xyz_pls_a",
+    "material": "PLS-3 (А)",
+    "color": "#f59e0b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      2.5,
+      7.6,
+      8.5
+    ],
+    "center_mm": [
+      67.0,
+      324.0,
+      50.4
+    ],
+    "volume_cm3": 0.05,
+    "mass_g": 0.1,
+    "web_stl": "/models/xyz/xyz_pls_a.stl",
+    "step_file": "cad/step/xyz/parts/xyz_pls_a.step"
+  },
+  {
+    "name": "xyz_pls_b",
+    "material": "PLS-3 (Б)",
+    "color": "#f59e0b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      2.5,
+      7.6,
+      8.5
+    ],
+    "center_mm": [
+      67.0,
+      346.0,
+      50.4
+    ],
+    "volume_cm3": 0.05,
+    "mass_g": 0.1,
+    "web_stl": "/models/xyz/xyz_pls_b.stl",
+    "step_file": "cad/step/xyz/parts/xyz_pls_b.step"
+  },
+  {
+    "name": "xyz_pls_v",
+    "material": "PLS-4 (В)",
+    "color": "#f59e0b",
+    "printed": false,
+    "group": "base",
+    "size_mm": [
+      2.5,
+      10.2,
+      8.5
+    ],
+    "center_mm": [
+      67.0,
+      368.0,
+      50.4
+    ],
+    "volume_cm3": 0.07,
+    "mass_g": 0.1,
+    "web_stl": "/models/xyz/xyz_pls_v.stl",
+    "step_file": "cad/step/xyz/parts/xyz_pls_v.step"
   },
   {
     "name": "xyz_battery_tray",
@@ -690,14 +1263,14 @@
     ],
     "center_mm": [
       95.0,
-      100.0,
-      35.5
+      108.0,
+      40.5
     ],
     "volume_cm3": 24.55,
     "mass_g": 27.57,
     "web_stl": "/models/xyz/xyz_battery_tray.stl",
     "step_file": "cad/step/xyz/parts/xyz_battery_tray.step",
-    "print_time_min": 130.72,
+    "print_time_min": 130.65,
     "stl_file": "cad/stl/xyz/xyz_battery_tray.stl",
     "threemf_file": "cad/3mf/xyz/xyz_battery_tray.3mf"
   },
@@ -714,8 +1287,8 @@
     ],
     "center_mm": [
       95.0,
-      100.0,
-      41.0
+      108.0,
+      46.1
     ],
     "volume_cm3": 99.13,
     "mass_g": 145.0,
@@ -734,15 +1307,15 @@
       185.0
     ],
     "center_mm": [
-      205.0,
-      30.0,
+      158.0,
+      470.0,
       117.5
     ],
     "volume_cm3": 88.23,
     "mass_g": 65.98,
     "web_stl": "/models/xyz/xyz_cam_mast_lower.stl",
     "step_file": "cad/step/xyz/parts/xyz_cam_mast_lower.step",
-    "print_time_min": 315.55,
+    "print_time_min": 317.77,
     "stl_file": "cad/stl/xyz/xyz_cam_mast_lower.stl",
     "threemf_file": "cad/3mf/xyz/xyz_cam_mast_lower.3mf"
   },
@@ -758,15 +1331,15 @@
       185.0
     ],
     "center_mm": [
-      205.0,
-      30.0,
-      302.5
+      158.0,
+      470.0,
+      302.6
     ],
     "volume_cm3": 88.23,
     "mass_g": 65.98,
     "web_stl": "/models/xyz/xyz_cam_mast_upper.stl",
     "step_file": "cad/step/xyz/parts/xyz_cam_mast_upper.step",
-    "print_time_min": 315.55,
+    "print_time_min": 317.77,
     "stl_file": "cad/stl/xyz/xyz_cam_mast_upper.stl",
     "threemf_file": "cad/3mf/xyz/xyz_cam_mast_upper.3mf"
   },
@@ -777,20 +1350,20 @@
     "printed": true,
     "group": "base",
     "size_mm": [
-      66.2,
-      66.2,
-      27.0
+      79.3,
+      82.8,
+      26.0
     ],
     "center_mm": [
-      212.1,
-      37.1,
-      408.5
+      171.5,
+      460.2,
+      408.2
     ],
-    "volume_cm3": 17.9,
-    "mass_g": 18.39,
+    "volume_cm3": 27.85,
+    "mass_g": 31.19,
     "web_stl": "/models/xyz/xyz_camera_clamp.stl",
     "step_file": "cad/step/xyz/parts/xyz_camera_clamp.step",
-    "print_time_min": 105.25,
+    "print_time_min": 159.73,
     "stl_file": "cad/stl/xyz/xyz_camera_clamp.stl",
     "threemf_file": "cad/3mf/xyz/xyz_camera_clamp.3mf"
   },
@@ -801,16 +1374,16 @@
     "printed": false,
     "group": "base",
     "size_mm": [
-      63.3,
-      63.3,
-      24.0
+      63.0,
+      70.6,
+      30.9
     ],
     "center_mm": [
-      220.0,
-      45.0,
-      427.0
+      175.3,
+      457.9,
+      436.8
     ],
-    "volume_cm3": 45.02,
+    "volume_cm3": 40.78,
     "mass_g": 65.0,
     "web_stl": "/models/xyz/xyz_usb_webcam.stl",
     "step_file": "cad/step/xyz/parts/xyz_usb_webcam.step"
